@@ -20,7 +20,7 @@ This project contains automated test scripts for validating:
 npm install
 
 2. Run tests:
-npx playwright test --headed
+npx playwright test
 
 3. Run with UI:
 npx playwright test --UI
